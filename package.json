@@ -1,0 +1,32 @@
+{
+  "name": "opencode-discord-presence",
+  "version": "1.0.0",
+  "description": "Discord Rich Presence for OpenCode: shows the project and what the assistant is doing right in your Discord profile.",
+  "type": "module",
+  "license": "MIT",
+  "author": "✧✼ Y U M E ✼✧ (yume-real)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yume-real/opencode-discord-presence.git"
+  },
+  "homepage": "https://github.com/yume-real/opencode-discord-presence#readme",
+  "bugs": {
+    "url": "https://github.com/yume-real/opencode-discord-presence/issues"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "discord",
+    "rich-presence",
+    "rpc"
+  ],
+  "files": [
+    "index.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "index.ts",
+  "peerDependencies": {
+    "@opencode/plugin": ">=2.0.0"
+  }
+}

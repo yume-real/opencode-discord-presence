@@ -1,0 +1,30 @@
+{
+  "plugins": [
+    {
+      "package": "./plugins/discord-presence",
+      "options": {
+        // The "Playing ..." line. {project} is replaced with the folder name.
+        "details": "OpenCode · {project}",
+        "busy": "Writing code…",
+        "idle": "Browsing the code",
+        "retry": "Waiting for a response…",
+        "asking": "Waiting for approval…",
+        // false hides the project name (removes {project} from details).
+        "showProject": true,
+        // How much silence counts as done (ms).
+        "idleAfter": 60000,
+        // When to remove the presence completely (ms, 0 - never).
+        "clearAfter": 1800000,
+        // Show the session timer.
+        "showElapsed": true,
+        // Up to two buttons, Discord does not accept more.
+        "buttons": [{ "label": "OpenCode", "url": "https://opencode.ai" }],
+        // Discord application (replace with your own from the Developer Portal).
+        "clientId": "1466770544748662819",
+        // Write connection details to %TEMP%/opencode/discord-presence.log.
+        "debug": false,
+        "enabled": true
+      }
+    }
+  ]
+}
