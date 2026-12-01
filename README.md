@@ -1,5 +1,12 @@
 # opencode-discord-presence
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](./LICENSE)
+[![Latest release](https://img.shields.io/github/v/release/yume-real/opencode-discord-presence?style=flat-square)](https://github.com/yume-real/opencode-discord-presence/releases)
+[![Stars](https://img.shields.io/github/stars/yume-real/opencode-discord-presence?style=flat-square)](https://github.com/yume-real/opencode-discord-presence/stargazers)
+[![OpenCode](https://img.shields.io/badge/OpenCode-plugin%20API%20v2-0f0f0f?style=flat-square)](https://opencode.ai)
+[![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square)](#requirements)
+
 Discord Rich Presence for [OpenCode](https://opencode.ai): your Discord profile shows the project you are working on and what the assistant is doing right now.
 
 ```
